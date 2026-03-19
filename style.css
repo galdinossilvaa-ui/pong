@@ -1,0 +1,37 @@
+.canvas {
+    border: 2px solid #39FF14; /* Neon green border */
+    background-color: black; /* Black background */
+}
+
+.scoreboard {
+    color: #39FF14; /* Neon green text */
+    font-family: 'Arial', sans-serif;
+    font-size: 24px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+body {
+    background-color: #1a1a1a; /* Dark background */
+    color: white; /* Default text color */
+    font-family: 'Courier New', Courier, monospace;
+}
+
+h1 {
+    color: #39FF14; /* Neon green heading */
+    text-align: center;
+}
+
+button {
+    background-color: #39FF14; /* Neon green button */
+    color: black; /* Button text color */
+    font-size: 18px;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #32b80f; /* Darker green on hover */
+}
